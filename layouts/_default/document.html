@@ -13,11 +13,11 @@
     <h2 id="doc-title">{{ .title }}</h2>
     <p class="muted">{{ site.Params.owner.name }} · {{ .date }}</p>
     <p class="btn-row-inline">
-      <a class="btn btn-solid" href="{{ $download }}">Download essay (PDF)</a>
+      <a class="btn btn-solid" href="{{ $download }}">Download document (PDF)</a>
       <a class="btn btn-outline" href="{{ $view }}">Open in Google Drive</a>
     </p>
     <iframe class="pdf-embed" src="{{ $embed }}" width="100%" height="900" loading="lazy" title="{{ .title }} (PDF)" allow="autoplay"></iframe>
-    <p class="muted">If the essay doesn’t appear above, <a href="{{ $view }}">open it in Google Drive</a>.</p>
+    <p class="muted">If the document doesn’t appear above, <a href="{{ $view }}">open it in Google Drive</a>.</p>
   </section>
   {{- end }}
 </article>
